@@ -1,0 +1,228 @@
+unidade,andar,final,tipologia,regime,metragem_m2
+0023,2,3,1 dormitório,HMP,35.95
+0024,2,4,1 dormitório,HMP,34.60
+0025,2,5,1 dormitório,HMP,34.80
+0026,2,6,1 dormitório,HMP,34.80
+0027,2,7,1 dormitório,HMP,35.95
+0031,3,1,studio,HMP,30.30
+0032,3,2,studio,HMP,30.25
+0033,3,3,1 dormitório,HMP,35.95
+0034,3,4,1 dormitório,HMP,34.60
+0035,3,5,1 dormitório,HMP,34.80
+0036,3,6,1 dormitório,HMP,34.80
+0037,3,7,1 dormitório,HMP,35.95
+0038,3,8,studio,HMP,30.25
+0039,3,9,studio,HMP,30.30
+0041,4,1,studio,HMP,30.30
+0042,4,2,studio,HMP,30.25
+0043,4,3,1 dormitório,HMP,36.00
+0044,4,4,1 dormitório,HMP,34.60
+0045,4,5,1 dormitório,HMP,34.80
+0046,4,6,1 dormitório,HMP,34.80
+0047,4,7,1 dormitório,HMP,36.00
+0048,4,8,studio,HMP,30.25
+0049,4,9,studio,HMP,30.30
+0051,5,1,studio,HMP,30.30
+0052,5,2,studio,HMP,30.25
+0053,5,3,1 dormitório,HMP,32.05
+0054,5,4,1 dormitório,HMP,31.20
+0055,5,5,1 dormitório,HMP,31.40
+0056,5,6,1 dormitório,HMP,31.40
+0057,5,7,1 dormitório,HMP,32.05
+0058,5,8,studio,HMP,30.25
+0059,5,9,studio,HMP,30.30
+0061,6,1,studio,HMP,30.30
+0062,6,2,studio,HMP,30.25
+0063,6,3,1 dormitório,HMP,32.05
+0064,6,4,1 dormitório,HMP,31.20
+0065,6,5,1 dormitório,HMP,31.40
+0066,6,6,1 dormitório,HMP,31.40
+0067,6,7,1 dormitório,HMP,32.05
+0068,6,8,studio,HMP,30.25
+0069,6,9,studio,HMP,30.30
+0071,7,1,studio,HMP,30.30
+0072,7,2,studio,HMP,30.25
+0073,7,3,1 dormitório,HMP,32.05
+0074,7,4,1 dormitório,HMP,31.20
+0075,7,5,1 dormitório,HMP,31.40
+0076,7,6,1 dormitório,HMP,31.40
+0077,7,7,1 dormitório,HMP,32.05
+0078,7,8,studio,HMP,30.25
+0079,7,9,studio,HMP,30.30
+0081,8,1,studio,HMP,30.30
+0082,8,2,studio,HMP,30.25
+0083,8,3,1 dormitório,HMP,32.05
+0084,8,4,1 dormitório,HMP,31.20
+0085,8,5,1 dormitório,HMP,31.40
+0086,8,6,1 dormitório,HMP,31.40
+0087,8,7,1 dormitório,HMP,32.05
+0088,8,8,studio,HMP,30.25
+0089,8,9,studio,HMP,30.30
+0091,9,1,studio,HMP,30.30
+0092,9,2,studio,HMP,30.25
+0093,9,3,1 dormitório,HMP,32.05
+0094,9,4,1 dormitório,HMP,31.20
+0095,9,5,1 dormitório,HMP,31.40
+0096,9,6,1 dormitório,HMP,31.40
+0097,9,7,1 dormitório,HMP,32.05
+0098,9,8,studio,HMP,30.25
+0099,9,9,studio,HMP,30.30
+0101,10,1,studio,HMP,30.30
+0102,10,2,studio,HMP,30.25
+0103,10,3,1 dormitório,HMP,32.05
+0104,10,4,1 dormitório,HMP,31.20
+0105,10,5,1 dormitório,HMP,31.40
+0106,10,6,1 dormitório,HMP,31.40
+0107,10,7,1 dormitório,HMP,32.05
+0108,10,8,studio,HMP,30.25
+0109,10,9,studio,HMP,30.30
+0111,11,1,studio,HMP,30.30
+0112,11,2,studio,HMP,30.25
+0113,11,3,1 dormitório,HMP,32.05
+0114,11,4,1 dormitório,HMP,31.20
+0115,11,5,1 dormitório,HMP,31.40
+0116,11,6,1 dormitório,HMP,31.40
+0117,11,7,1 dormitório,HMP,32.05
+0118,11,8,studio,HMP,30.25
+0119,11,9,studio,HMP,30.30
+0121,12,1,studio,HMP,30.30
+0122,12,2,studio,HMP,30.25
+0123,12,3,1 dormitório,HMP,32.05
+0124,12,4,1 dormitório,HMP,31.20
+0125,12,5,1 dormitório,HMP,31.40
+0126,12,6,1 dormitório,HMP,31.40
+0127,12,7,1 dormitório,HMP,32.05
+0128,12,8,studio,HMP,30.25
+0129,12,9,studio,HMP,30.30
+0131,13,1,studio,HMP,30.30
+0132,13,2,studio,HMP,30.25
+0133,13,3,1 dormitório,HMP,32.05
+0134,13,4,1 dormitório,HMP,31.20
+0135,13,5,1 dormitório,HMP,31.40
+0136,13,6,1 dormitório,HMP,31.40
+0137,13,7,1 dormitório,HMP,32.05
+0138,13,8,studio,HMP,30.25
+0139,13,9,studio,HMP,30.30
+0141,14,1,studio,HMP,30.30
+0142,14,2,studio,HMP,30.25
+0143,14,3,1 dormitório,HMP,32.05
+0144,14,4,1 dormitório,HMP,31.20
+0145,14,5,1 dormitório,HMP,31.40
+0146,14,6,1 dormitório,HMP,31.40
+0147,14,7,1 dormitório,HMP,32.05
+0148,14,8,studio,HMP,30.25
+0149,14,9,studio,HMP,30.30
+0151,15,1,studio,R2V,30.30
+0152,15,2,studio,R2V,30.25
+0153,15,3,1 dormitório,R2V,32.05
+0154,15,4,1 dormitório,R2V,31.20
+0155,15,5,1 dormitório,R2V,31.40
+0156,15,6,1 dormitório,R2V,31.40
+0157,15,7,1 dormitório,R2V,32.05
+0158,15,8,studio,R2V,30.25
+0159,15,9,studio,R2V,30.30
+0161,16,1,studio,R2V,30.30
+0162,16,2,studio,R2V,30.25
+0163,16,3,1 dormitório,R2V,32.05
+0164,16,4,1 dormitório,R2V,31.20
+0165,16,5,1 dormitório,R2V,31.40
+0166,16,6,1 dormitório,R2V,31.40
+0167,16,7,1 dormitório,R2V,32.05
+0168,16,8,studio,R2V,30.25
+0169,16,9,studio,R2V,30.30
+0171,17,1,studio,R2V,30.30
+0172,17,2,studio,R2V,30.25
+0173,17,3,1 dormitório,R2V,32.05
+0174,17,4,1 dormitório,R2V,31.20
+0175,17,5,1 dormitório,R2V,31.40
+0176,17,6,1 dormitório,R2V,31.40
+0177,17,7,1 dormitório,R2V,32.05
+0178,17,8,studio,R2V,30.25
+0179,17,9,studio,R2V,30.30
+0181,18,1,studio,R2V,30.30
+0182,18,2,studio,R2V,30.25
+0183,18,3,1 dormitório,R2V,32.05
+0184,18,4,1 dormitório,R2V,31.20
+0185,18,5,1 dormitório,R2V,31.40
+0186,18,6,1 dormitório,R2V,31.40
+0187,18,7,1 dormitório,R2V,32.05
+0188,18,8,studio,R2V,30.25
+0189,18,9,studio,R2V,30.30
+0191,19,1,studio,R2V,30.30
+0192,19,2,studio,R2V,30.25
+0193,19,3,1 dormitório,R2V,32.05
+0194,19,4,1 dormitório,R2V,31.20
+0195,19,5,1 dormitório,R2V,31.40
+0196,19,6,1 dormitório,R2V,31.40
+0197,19,7,1 dormitório,R2V,32.05
+0198,19,8,studio,R2V,30.25
+0199,19,9,studio,R2V,30.30
+0201,20,1,studio,R2V,30.30
+0202,20,2,studio,R2V,30.25
+0203,20,3,1 dormitório,R2V,32.05
+0204,20,4,1 dormitório,R2V,31.20
+0205,20,5,1 dormitório,R2V,31.40
+0206,20,6,1 dormitório,R2V,31.40
+0207,20,7,1 dormitório,R2V,32.05
+0208,20,8,studio,R2V,30.25
+0209,20,9,studio,R2V,30.30
+0211,21,1,studio,R2V,30.30
+0212,21,2,studio,R2V,30.25
+0213,21,3,1 dormitório,R2V,32.05
+0214,21,4,1 dormitório,R2V,31.20
+0215,21,5,1 dormitório,R2V,31.40
+0216,21,6,1 dormitório,R2V,31.40
+0217,21,7,1 dormitório,R2V,32.05
+0218,21,8,studio,R2V,30.25
+0219,21,9,studio,R2V,30.30
+0221,22,1,studio,R2V,30.30
+0222,22,2,studio,R2V,30.25
+0223,22,3,1 dormitório,R2V,32.05
+0224,22,4,1 dormitório,R2V,31.20
+0225,22,5,1 dormitório,R2V,31.40
+0226,22,6,1 dormitório,R2V,31.40
+0227,22,7,1 dormitório,R2V,32.05
+0228,22,8,studio,R2V,30.25
+0229,22,9,studio,R2V,30.30
+0231,23,1,studio,R2V,30.30
+0232,23,2,studio,R2V,30.25
+0233,23,3,1 dormitório,R2V,32.05
+0234,23,4,1 dormitório,R2V,31.20
+0235,23,5,1 dormitório,R2V,31.40
+0236,23,6,1 dormitório,R2V,31.40
+0237,23,7,1 dormitório,R2V,32.05
+0238,23,8,studio,R2V,30.25
+0239,23,9,studio,R2V,30.30
+0241,24,1,studio,R2V,30.30
+0242,24,2,studio,R2V,30.25
+0243,24,3,1 dormitório,R2V,32.05
+0244,24,4,1 dormitório,R2V,31.20
+0245,24,5,1 dormitório,R2V,31.40
+0246,24,6,1 dormitório,R2V,31.40
+0247,24,7,1 dormitório,R2V,32.05
+0248,24,8,studio,R2V,30.25
+0249,24,9,studio,R2V,30.30
+0251,25,1,studio,R2V,30.30
+0252,25,2,studio,R2V,30.25
+0253,25,3,1 dormitório,R2V,32.05
+0254,25,4,1 dormitório,R2V,31.20
+0255,25,5,1 dormitório,R2V,31.40
+0256,25,6,1 dormitório,R2V,31.40
+0257,25,7,1 dormitório,R2V,32.05
+0258,25,8,studio,R2V,30.25
+0259,25,9,studio,R2V,30.30
+0261,26,1,studio,R2V,30.30
+0262,26,2,studio,R2V,30.25
+0263,26,3,1 dormitório,R2V,32.05
+0264,26,4,1 dormitório,R2V,31.20
+0265,26,5,1 dormitório,R2V,31.40
+0266,26,6,1 dormitório,R2V,31.40
+0267,26,7,1 dormitório,R2V,32.05
+0268,26,8,studio,R2V,30.25
+0269,26,9,studio,R2V,30.30
+0271,27,1,studio,R2V,30.30
+0272,27,2,studio,R2V,30.25
+0273,27,3,1 dormitório,R2V,32.60
+0277,27,7,1 dormitório,R2V,32.60
+0278,27,8,studio,R2V,30.25
+0279,27,9,studio,R2V,30.30

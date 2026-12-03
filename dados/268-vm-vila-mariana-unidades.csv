@@ -1,0 +1,379 @@
+unidade,andar,final,tipologia,area_privativa_m2,regime,regime_fonte,pcd,face,direcao,sol
+101,1,01,studio,26.22,HMP,planta de prumadas da incorporadora,,Lateral,oeste-noroeste,Sol da tarde
+102,1,02,1 dormitório,30.54,R2V,book e tabela out/2026,,Canto da frente,oeste-noroeste e sul-sudoeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+103,1,03,studio,20.00,R2V,book e tabela out/2026,,"Frente, voltada para a Rua Capitão Cavalcanti",sul-sudoeste,"Pouco sol direto; um pouco no fim da tarde, no verão"
+104,1,04,studio,20.00,R2V,book e tabela out/2026,,"Frente, voltada para a Rua Capitão Cavalcanti",sul-sudoeste,"Pouco sol direto; um pouco no fim da tarde, no verão"
+105,1,05,studio,20.00,R2V,book e tabela out/2026,,"Frente, voltada para a Rua Capitão Cavalcanti",sul-sudoeste,"Pouco sol direto; um pouco no fim da tarde, no verão"
+106,1,06,1 dormitório,30.54,R2V,book e tabela out/2026,,Canto da frente,leste-sudeste e sul-sudoeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+107,1,07,studio,24.48,HMP,book (planta do final),sim,Lateral,leste-sudeste,Sol da manhã
+108,1,08,studio,24.48,HIS-2,tabela out/2026,sim,Lateral,leste-sudeste,Sol da manhã
+109,1,09,studio,24.48,HIS-2,tabela out/2026,sim,Lateral,leste-sudeste,Sol da manhã
+110,1,10,studio,24.48,HIS-2,tabela out/2026,sim,Lateral,leste-sudeste,Sol da manhã
+111,1,11,studio,26.22,HIS-2,book (planta do final),,Lateral,oeste-noroeste,Sol da tarde
+112,1,12,studio,24.43,HIS-2,book (planta do final),,Lateral,oeste-noroeste,Sol da tarde
+113,1,13,1 dormitório,30.54,R2V,book e tabela out/2026,,Canto dos fundos,norte-nordeste e leste-sudeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+114,1,14,studio,21.47,R2V,book (planta do final),,Fundos,norte-nordeste,"Sol o ano todo, da manhã ao começo da tarde; no inverno, quase o dia todo"
+115,1,15,studio,21.47,R2V,book (planta do final),,Fundos,norte-nordeste,"Sol o ano todo, da manhã ao começo da tarde; no inverno, quase o dia todo"
+116,1,16,studio,21.47,R2V,book (planta do final),,Fundos,norte-nordeste,"Sol o ano todo, da manhã ao começo da tarde; no inverno, quase o dia todo"
+117,1,17,1 dormitório,30.54,R2V,book (planta do final),,Canto dos fundos,norte-nordeste e oeste-noroeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+118,1,18,studio,24.43,HIS-2,planta de prumadas da incorporadora,,Lateral,oeste-noroeste,Sol da tarde
+201,2,01,studio,26.22,HMP,tabela out/2026,,Lateral,oeste-noroeste,Sol da tarde
+202,2,02,1 dormitório,30.54,R2V,book e tabela out/2026,,Canto da frente,oeste-noroeste e sul-sudoeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+203,2,03,studio,20.00,R2V,book e tabela out/2026,,"Frente, voltada para a Rua Capitão Cavalcanti",sul-sudoeste,"Pouco sol direto; um pouco no fim da tarde, no verão"
+204,2,04,studio,20.00,R2V,book e tabela out/2026,,"Frente, voltada para a Rua Capitão Cavalcanti",sul-sudoeste,"Pouco sol direto; um pouco no fim da tarde, no verão"
+205,2,05,studio,20.00,R2V,book e tabela out/2026,,"Frente, voltada para a Rua Capitão Cavalcanti",sul-sudoeste,"Pouco sol direto; um pouco no fim da tarde, no verão"
+206,2,06,1 dormitório,30.54,R2V,book e tabela out/2026,,Canto da frente,leste-sudeste e sul-sudoeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+207,2,07,studio,24.48,HIS-2,book e tabela out/2026,,Lateral,leste-sudeste,Sol da manhã
+208,2,08,studio,24.48,HIS-2,tabela out/2026,,Lateral,leste-sudeste,Sol da manhã
+209,2,09,studio,24.48,HIS-2,tabela out/2026,,Lateral,leste-sudeste,Sol da manhã
+210,2,10,studio,24.48,HIS-2,tabela out/2026,,Lateral,leste-sudeste,Sol da manhã
+211,2,11,studio,26.22,HMP,book e tabela out/2026,,Lateral,oeste-noroeste,Sol da tarde
+212,2,12,studio,24.43,HIS-2,book e tabela out/2026,,Lateral,oeste-noroeste,Sol da tarde
+213,2,13,1 dormitório,30.54,R2V,book e tabela out/2026,,Canto dos fundos,norte-nordeste e leste-sudeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+214,2,14,studio,21.47,R2V,book e tabela out/2026,,Fundos,norte-nordeste,"Sol o ano todo, da manhã ao começo da tarde; no inverno, quase o dia todo"
+215,2,15,studio,21.47,R2V,book e tabela out/2026,,Fundos,norte-nordeste,"Sol o ano todo, da manhã ao começo da tarde; no inverno, quase o dia todo"
+216,2,16,studio,21.47,R2V,book e tabela out/2026,,Fundos,norte-nordeste,"Sol o ano todo, da manhã ao começo da tarde; no inverno, quase o dia todo"
+217,2,17,1 dormitório,30.54,R2V,book e tabela out/2026,,Canto dos fundos,norte-nordeste e oeste-noroeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+218,2,18,studio,24.43,HIS-2,tabela out/2026,,Lateral,oeste-noroeste,Sol da tarde
+301,3,01,studio,26.22,HMP,tabela out/2026,,Lateral,oeste-noroeste,Sol da tarde
+302,3,02,1 dormitório,30.54,R2V,book e tabela out/2026,,Canto da frente,oeste-noroeste e sul-sudoeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+303,3,03,studio,20.00,R2V,book e tabela out/2026,,"Frente, voltada para a Rua Capitão Cavalcanti",sul-sudoeste,"Pouco sol direto; um pouco no fim da tarde, no verão"
+304,3,04,studio,20.00,R2V,book e tabela out/2026,,"Frente, voltada para a Rua Capitão Cavalcanti",sul-sudoeste,"Pouco sol direto; um pouco no fim da tarde, no verão"
+305,3,05,studio,20.00,R2V,book e tabela out/2026,,"Frente, voltada para a Rua Capitão Cavalcanti",sul-sudoeste,"Pouco sol direto; um pouco no fim da tarde, no verão"
+306,3,06,1 dormitório,30.54,R2V,book e tabela out/2026,,Canto da frente,leste-sudeste e sul-sudoeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+307,3,07,studio,24.48,HIS-2,book e tabela out/2026,,Lateral,leste-sudeste,Sol da manhã
+308,3,08,studio,24.48,HIS-2,tabela out/2026,,Lateral,leste-sudeste,Sol da manhã
+309,3,09,studio,24.48,HIS-2,tabela out/2026,,Lateral,leste-sudeste,Sol da manhã
+310,3,10,studio,24.48,HIS-2,tabela out/2026,,Lateral,leste-sudeste,Sol da manhã
+311,3,11,studio,26.22,HMP,book e tabela out/2026,,Lateral,oeste-noroeste,Sol da tarde
+312,3,12,studio,24.43,HIS-2,book e tabela out/2026,,Lateral,oeste-noroeste,Sol da tarde
+313,3,13,1 dormitório,30.54,R2V,book e tabela out/2026,,Canto dos fundos,norte-nordeste e leste-sudeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+314,3,14,studio,21.47,R2V,book e tabela out/2026,,Fundos,norte-nordeste,"Sol o ano todo, da manhã ao começo da tarde; no inverno, quase o dia todo"
+315,3,15,studio,21.47,R2V,book e tabela out/2026,,Fundos,norte-nordeste,"Sol o ano todo, da manhã ao começo da tarde; no inverno, quase o dia todo"
+316,3,16,studio,21.47,R2V,book e tabela out/2026,,Fundos,norte-nordeste,"Sol o ano todo, da manhã ao começo da tarde; no inverno, quase o dia todo"
+317,3,17,1 dormitório,30.54,R2V,book e tabela out/2026,,Canto dos fundos,norte-nordeste e oeste-noroeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+318,3,18,studio,24.43,HIS-2,tabela out/2026,,Lateral,oeste-noroeste,Sol da tarde
+401,4,01,studio,26.22,HMP,tabela out/2026,,Lateral,oeste-noroeste,Sol da tarde
+402,4,02,1 dormitório,30.54,R2V,book e tabela out/2026,,Canto da frente,oeste-noroeste e sul-sudoeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+403,4,03,studio,20.00,R2V,book e tabela out/2026,,"Frente, voltada para a Rua Capitão Cavalcanti",sul-sudoeste,"Pouco sol direto; um pouco no fim da tarde, no verão"
+404,4,04,studio,20.00,R2V,book e tabela out/2026,,"Frente, voltada para a Rua Capitão Cavalcanti",sul-sudoeste,"Pouco sol direto; um pouco no fim da tarde, no verão"
+405,4,05,studio,20.00,R2V,book e tabela out/2026,,"Frente, voltada para a Rua Capitão Cavalcanti",sul-sudoeste,"Pouco sol direto; um pouco no fim da tarde, no verão"
+406,4,06,1 dormitório,30.54,R2V,book e tabela out/2026,,Canto da frente,leste-sudeste e sul-sudoeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+407,4,07,studio,24.48,HIS-2,book e tabela out/2026,,Lateral,leste-sudeste,Sol da manhã
+408,4,08,studio,24.48,HIS-2,tabela out/2026,,Lateral,leste-sudeste,Sol da manhã
+409,4,09,studio,24.48,HIS-2,tabela out/2026,,Lateral,leste-sudeste,Sol da manhã
+410,4,10,studio,24.48,HIS-2,tabela out/2026,,Lateral,leste-sudeste,Sol da manhã
+411,4,11,studio,26.22,HMP,book e tabela out/2026,,Lateral,oeste-noroeste,Sol da tarde
+412,4,12,studio,24.43,HIS-2,book e tabela out/2026,,Lateral,oeste-noroeste,Sol da tarde
+413,4,13,1 dormitório,30.54,R2V,book e tabela out/2026,,Canto dos fundos,norte-nordeste e leste-sudeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+414,4,14,studio,21.47,R2V,book e tabela out/2026,,Fundos,norte-nordeste,"Sol o ano todo, da manhã ao começo da tarde; no inverno, quase o dia todo"
+415,4,15,studio,21.47,R2V,book e tabela out/2026,,Fundos,norte-nordeste,"Sol o ano todo, da manhã ao começo da tarde; no inverno, quase o dia todo"
+416,4,16,studio,21.47,R2V,book e tabela out/2026,,Fundos,norte-nordeste,"Sol o ano todo, da manhã ao começo da tarde; no inverno, quase o dia todo"
+417,4,17,1 dormitório,30.54,R2V,book e tabela out/2026,,Canto dos fundos,norte-nordeste e oeste-noroeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+418,4,18,studio,24.43,HIS-2,tabela out/2026,,Lateral,oeste-noroeste,Sol da tarde
+501,5,01,studio,26.22,HMP,tabela out/2026,,Lateral,oeste-noroeste,Sol da tarde
+502,5,02,1 dormitório,30.54,R2V,book e tabela out/2026,,Canto da frente,oeste-noroeste e sul-sudoeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+503,5,03,studio,20.00,R2V,book e tabela out/2026,,"Frente, voltada para a Rua Capitão Cavalcanti",sul-sudoeste,"Pouco sol direto; um pouco no fim da tarde, no verão"
+504,5,04,studio,20.00,R2V,book e tabela out/2026,,"Frente, voltada para a Rua Capitão Cavalcanti",sul-sudoeste,"Pouco sol direto; um pouco no fim da tarde, no verão"
+505,5,05,studio,20.00,R2V,book e tabela out/2026,,"Frente, voltada para a Rua Capitão Cavalcanti",sul-sudoeste,"Pouco sol direto; um pouco no fim da tarde, no verão"
+506,5,06,1 dormitório,30.54,R2V,book e tabela out/2026,,Canto da frente,leste-sudeste e sul-sudoeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+507,5,07,studio,24.48,HIS-2,book e tabela out/2026,,Lateral,leste-sudeste,Sol da manhã
+508,5,08,studio,24.48,HIS-2,tabela out/2026,,Lateral,leste-sudeste,Sol da manhã
+509,5,09,studio,24.48,HIS-2,tabela out/2026,,Lateral,leste-sudeste,Sol da manhã
+510,5,10,studio,24.48,HIS-2,tabela out/2026,,Lateral,leste-sudeste,Sol da manhã
+511,5,11,studio,26.22,HMP,book e tabela out/2026,,Lateral,oeste-noroeste,Sol da tarde
+512,5,12,studio,24.43,HIS-2,book e tabela out/2026,,Lateral,oeste-noroeste,Sol da tarde
+513,5,13,1 dormitório,30.54,R2V,book e tabela out/2026,,Canto dos fundos,norte-nordeste e leste-sudeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+514,5,14,studio,21.47,R2V,book e tabela out/2026,,Fundos,norte-nordeste,"Sol o ano todo, da manhã ao começo da tarde; no inverno, quase o dia todo"
+515,5,15,studio,21.47,R2V,book e tabela out/2026,,Fundos,norte-nordeste,"Sol o ano todo, da manhã ao começo da tarde; no inverno, quase o dia todo"
+516,5,16,studio,21.47,R2V,book e tabela out/2026,,Fundos,norte-nordeste,"Sol o ano todo, da manhã ao começo da tarde; no inverno, quase o dia todo"
+517,5,17,1 dormitório,30.54,R2V,book e tabela out/2026,,Canto dos fundos,norte-nordeste e oeste-noroeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+518,5,18,studio,24.43,HIS-2,tabela out/2026,,Lateral,oeste-noroeste,Sol da tarde
+601,6,01,studio,26.22,HMP,tabela out/2026,,Lateral,oeste-noroeste,Sol da tarde
+602,6,02,1 dormitório,30.54,R2V,book e tabela out/2026,,Canto da frente,oeste-noroeste e sul-sudoeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+603,6,03,studio,20.00,R2V,book e tabela out/2026,,"Frente, voltada para a Rua Capitão Cavalcanti",sul-sudoeste,"Pouco sol direto; um pouco no fim da tarde, no verão"
+604,6,04,studio,20.00,R2V,book e tabela out/2026,,"Frente, voltada para a Rua Capitão Cavalcanti",sul-sudoeste,"Pouco sol direto; um pouco no fim da tarde, no verão"
+605,6,05,studio,20.00,R2V,book e tabela out/2026,,"Frente, voltada para a Rua Capitão Cavalcanti",sul-sudoeste,"Pouco sol direto; um pouco no fim da tarde, no verão"
+606,6,06,1 dormitório,30.54,R2V,book e tabela out/2026,,Canto da frente,leste-sudeste e sul-sudoeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+607,6,07,studio,24.48,HIS-2,book e tabela out/2026,,Lateral,leste-sudeste,Sol da manhã
+608,6,08,studio,24.48,HIS-2,tabela out/2026,,Lateral,leste-sudeste,Sol da manhã
+609,6,09,studio,24.48,HIS-2,tabela out/2026,,Lateral,leste-sudeste,Sol da manhã
+610,6,10,studio,24.48,HIS-2,tabela out/2026,,Lateral,leste-sudeste,Sol da manhã
+611,6,11,studio,26.22,HMP,book e tabela out/2026,,Lateral,oeste-noroeste,Sol da tarde
+612,6,12,studio,24.43,HIS-2,book e tabela out/2026,,Lateral,oeste-noroeste,Sol da tarde
+613,6,13,1 dormitório,30.54,R2V,book e tabela out/2026,,Canto dos fundos,norte-nordeste e leste-sudeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+614,6,14,studio,21.47,R2V,book e tabela out/2026,,Fundos,norte-nordeste,"Sol o ano todo, da manhã ao começo da tarde; no inverno, quase o dia todo"
+615,6,15,studio,21.47,R2V,book e tabela out/2026,,Fundos,norte-nordeste,"Sol o ano todo, da manhã ao começo da tarde; no inverno, quase o dia todo"
+616,6,16,studio,21.47,R2V,book e tabela out/2026,,Fundos,norte-nordeste,"Sol o ano todo, da manhã ao começo da tarde; no inverno, quase o dia todo"
+617,6,17,1 dormitório,30.54,R2V,book e tabela out/2026,,Canto dos fundos,norte-nordeste e oeste-noroeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+618,6,18,studio,24.43,HIS-2,tabela out/2026,,Lateral,oeste-noroeste,Sol da tarde
+701,7,01,studio,26.22,HMP,tabela out/2026,,Lateral,oeste-noroeste,Sol da tarde
+702,7,02,1 dormitório,30.54,R2V,book e tabela out/2026,,Canto da frente,oeste-noroeste e sul-sudoeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+703,7,03,studio,20.00,R2V,book e tabela out/2026,,"Frente, voltada para a Rua Capitão Cavalcanti",sul-sudoeste,"Pouco sol direto; um pouco no fim da tarde, no verão"
+704,7,04,studio,20.00,R2V,book e tabela out/2026,,"Frente, voltada para a Rua Capitão Cavalcanti",sul-sudoeste,"Pouco sol direto; um pouco no fim da tarde, no verão"
+705,7,05,studio,20.00,R2V,book e tabela out/2026,,"Frente, voltada para a Rua Capitão Cavalcanti",sul-sudoeste,"Pouco sol direto; um pouco no fim da tarde, no verão"
+706,7,06,1 dormitório,30.54,R2V,book e tabela out/2026,,Canto da frente,leste-sudeste e sul-sudoeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+707,7,07,studio,24.48,HIS-2,book e tabela out/2026,,Lateral,leste-sudeste,Sol da manhã
+708,7,08,studio,24.48,HIS-2,tabela out/2026,,Lateral,leste-sudeste,Sol da manhã
+709,7,09,studio,24.48,HIS-2,tabela out/2026,,Lateral,leste-sudeste,Sol da manhã
+710,7,10,studio,24.48,HIS-2,tabela out/2026,,Lateral,leste-sudeste,Sol da manhã
+711,7,11,studio,26.22,HMP,book e tabela out/2026,,Lateral,oeste-noroeste,Sol da tarde
+712,7,12,studio,24.43,HIS-2,book e tabela out/2026,,Lateral,oeste-noroeste,Sol da tarde
+713,7,13,1 dormitório,30.54,R2V,book e tabela out/2026,,Canto dos fundos,norte-nordeste e leste-sudeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+714,7,14,studio,21.47,R2V,book e tabela out/2026,,Fundos,norte-nordeste,"Sol o ano todo, da manhã ao começo da tarde; no inverno, quase o dia todo"
+715,7,15,studio,21.47,R2V,book e tabela out/2026,,Fundos,norte-nordeste,"Sol o ano todo, da manhã ao começo da tarde; no inverno, quase o dia todo"
+716,7,16,studio,21.47,R2V,book e tabela out/2026,,Fundos,norte-nordeste,"Sol o ano todo, da manhã ao começo da tarde; no inverno, quase o dia todo"
+717,7,17,1 dormitório,30.54,R2V,book e tabela out/2026,,Canto dos fundos,norte-nordeste e oeste-noroeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+718,7,18,studio,24.43,HIS-2,tabela out/2026,,Lateral,oeste-noroeste,Sol da tarde
+801,8,01,studio,26.22,HMP,planta de prumadas da incorporadora,,Lateral,oeste-noroeste,Sol da tarde
+802,8,02,1 dormitório,30.54,R2V,book (planta do final),,Canto da frente,oeste-noroeste e sul-sudoeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+803,8,03,studio,20.00,R2V,book (planta do final),,"Frente, voltada para a Rua Capitão Cavalcanti",sul-sudoeste,"Pouco sol direto; um pouco no fim da tarde, no verão"
+804,8,04,studio,20.00,R2V,book (planta do final),,"Frente, voltada para a Rua Capitão Cavalcanti",sul-sudoeste,"Pouco sol direto; um pouco no fim da tarde, no verão"
+805,8,05,studio,20.00,R2V,book (planta do final),,"Frente, voltada para a Rua Capitão Cavalcanti",sul-sudoeste,"Pouco sol direto; um pouco no fim da tarde, no verão"
+806,8,06,1 dormitório,30.54,R2V,book (planta do final),,Canto da frente,leste-sudeste e sul-sudoeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+807,8,07,studio,24.48,HIS-2,book (planta do final),,Lateral,leste-sudeste,Sol da manhã
+808,8,08,studio,24.48,HIS-2,planta de prumadas da incorporadora,,Lateral,leste-sudeste,Sol da manhã
+809,8,09,studio,24.48,HIS-2,planta de prumadas da incorporadora,,Lateral,leste-sudeste,Sol da manhã
+810,8,10,studio,24.48,HIS-2,planta de prumadas da incorporadora,,Lateral,leste-sudeste,Sol da manhã
+811,8,11,studio,26.22,HMP,book (planta do final),,Lateral,oeste-noroeste,Sol da tarde
+812,8,12,studio,24.43,HIS-2,book (planta do final),,Lateral,oeste-noroeste,Sol da tarde
+813,8,13,1 dormitório,30.54,R2V,book (planta do final),,Canto dos fundos,norte-nordeste e leste-sudeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+814,8,14,studio,21.47,R2V,book (planta do final),,Fundos,norte-nordeste,"Sol o ano todo, da manhã ao começo da tarde; no inverno, quase o dia todo"
+815,8,15,studio,21.47,R2V,book (planta do final),,Fundos,norte-nordeste,"Sol o ano todo, da manhã ao começo da tarde; no inverno, quase o dia todo"
+816,8,16,studio,21.47,R2V,book (planta do final),,Fundos,norte-nordeste,"Sol o ano todo, da manhã ao começo da tarde; no inverno, quase o dia todo"
+817,8,17,1 dormitório,30.54,R2V,book (planta do final),,Canto dos fundos,norte-nordeste e oeste-noroeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+818,8,18,studio,24.43,HIS-2,planta de prumadas da incorporadora,,Lateral,oeste-noroeste,Sol da tarde
+901,9,01,studio,26.22,HMP,planta de prumadas da incorporadora,,Lateral,oeste-noroeste,Sol da tarde
+902,9,02,1 dormitório,30.54,R2V,book (planta do final),,Canto da frente,oeste-noroeste e sul-sudoeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+903,9,03,studio,20.00,R2V,book (planta do final),,"Frente, voltada para a Rua Capitão Cavalcanti",sul-sudoeste,"Pouco sol direto; um pouco no fim da tarde, no verão"
+904,9,04,studio,20.00,R2V,book (planta do final),,"Frente, voltada para a Rua Capitão Cavalcanti",sul-sudoeste,"Pouco sol direto; um pouco no fim da tarde, no verão"
+905,9,05,studio,20.00,R2V,book (planta do final),,"Frente, voltada para a Rua Capitão Cavalcanti",sul-sudoeste,"Pouco sol direto; um pouco no fim da tarde, no verão"
+906,9,06,1 dormitório,30.54,R2V,book (planta do final),,Canto da frente,leste-sudeste e sul-sudoeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+907,9,07,studio,24.48,HIS-2,book (planta do final),,Lateral,leste-sudeste,Sol da manhã
+908,9,08,studio,24.48,HIS-2,planta de prumadas da incorporadora,,Lateral,leste-sudeste,Sol da manhã
+909,9,09,studio,24.48,HIS-2,planta de prumadas da incorporadora,,Lateral,leste-sudeste,Sol da manhã
+910,9,10,studio,24.48,HIS-2,planta de prumadas da incorporadora,,Lateral,leste-sudeste,Sol da manhã
+911,9,11,studio,26.22,HMP,book (planta do final),,Lateral,oeste-noroeste,Sol da tarde
+912,9,12,studio,24.43,HIS-2,book (planta do final),,Lateral,oeste-noroeste,Sol da tarde
+913,9,13,1 dormitório,30.54,R2V,book (planta do final),,Canto dos fundos,norte-nordeste e leste-sudeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+914,9,14,studio,21.47,R2V,book (planta do final),,Fundos,norte-nordeste,"Sol o ano todo, da manhã ao começo da tarde; no inverno, quase o dia todo"
+915,9,15,studio,21.47,R2V,book (planta do final),,Fundos,norte-nordeste,"Sol o ano todo, da manhã ao começo da tarde; no inverno, quase o dia todo"
+916,9,16,studio,21.47,R2V,book (planta do final),,Fundos,norte-nordeste,"Sol o ano todo, da manhã ao começo da tarde; no inverno, quase o dia todo"
+917,9,17,1 dormitório,30.54,R2V,book (planta do final),,Canto dos fundos,norte-nordeste e oeste-noroeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+918,9,18,studio,24.43,HIS-2,planta de prumadas da incorporadora,,Lateral,oeste-noroeste,Sol da tarde
+1001,10,01,studio,26.22,HMP,planta de prumadas da incorporadora,,Lateral,oeste-noroeste,Sol da tarde
+1002,10,02,1 dormitório,30.54,R2V,book (planta do final),,Canto da frente,oeste-noroeste e sul-sudoeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+1003,10,03,studio,20.00,R2V,book (planta do final),,"Frente, voltada para a Rua Capitão Cavalcanti",sul-sudoeste,"Pouco sol direto; um pouco no fim da tarde, no verão"
+1004,10,04,studio,20.00,R2V,book (planta do final),,"Frente, voltada para a Rua Capitão Cavalcanti",sul-sudoeste,"Pouco sol direto; um pouco no fim da tarde, no verão"
+1005,10,05,studio,20.00,R2V,book (planta do final),,"Frente, voltada para a Rua Capitão Cavalcanti",sul-sudoeste,"Pouco sol direto; um pouco no fim da tarde, no verão"
+1006,10,06,1 dormitório,30.54,R2V,book (planta do final),,Canto da frente,leste-sudeste e sul-sudoeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+1007,10,07,studio,24.48,HIS-2,book (planta do final),,Lateral,leste-sudeste,Sol da manhã
+1008,10,08,studio,24.48,HIS-2,planta de prumadas da incorporadora,,Lateral,leste-sudeste,Sol da manhã
+1009,10,09,studio,24.48,HIS-2,planta de prumadas da incorporadora,,Lateral,leste-sudeste,Sol da manhã
+1010,10,10,studio,24.48,HIS-2,planta de prumadas da incorporadora,,Lateral,leste-sudeste,Sol da manhã
+1011,10,11,studio,26.22,HMP,book (planta do final),,Lateral,oeste-noroeste,Sol da tarde
+1012,10,12,studio,24.43,HIS-2,book (planta do final),,Lateral,oeste-noroeste,Sol da tarde
+1013,10,13,1 dormitório,30.54,R2V,book (planta do final),,Canto dos fundos,norte-nordeste e leste-sudeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+1014,10,14,studio,21.47,R2V,book (planta do final),,Fundos,norte-nordeste,"Sol o ano todo, da manhã ao começo da tarde; no inverno, quase o dia todo"
+1015,10,15,studio,21.47,R2V,book (planta do final),,Fundos,norte-nordeste,"Sol o ano todo, da manhã ao começo da tarde; no inverno, quase o dia todo"
+1016,10,16,studio,21.47,R2V,book (planta do final),,Fundos,norte-nordeste,"Sol o ano todo, da manhã ao começo da tarde; no inverno, quase o dia todo"
+1017,10,17,1 dormitório,30.54,R2V,book (planta do final),,Canto dos fundos,norte-nordeste e oeste-noroeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+1018,10,18,studio,24.43,HIS-2,planta de prumadas da incorporadora,,Lateral,oeste-noroeste,Sol da tarde
+1101,11,01,studio,26.22,HMP,planta de prumadas da incorporadora,,Lateral,oeste-noroeste,Sol da tarde
+1102,11,02,1 dormitório,30.54,R2V,book (planta do final),,Canto da frente,oeste-noroeste e sul-sudoeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+1103,11,03,studio,20.00,R2V,book (planta do final),,"Frente, voltada para a Rua Capitão Cavalcanti",sul-sudoeste,"Pouco sol direto; um pouco no fim da tarde, no verão"
+1104,11,04,studio,20.00,R2V,book (planta do final),,"Frente, voltada para a Rua Capitão Cavalcanti",sul-sudoeste,"Pouco sol direto; um pouco no fim da tarde, no verão"
+1105,11,05,studio,20.00,R2V,book (planta do final),,"Frente, voltada para a Rua Capitão Cavalcanti",sul-sudoeste,"Pouco sol direto; um pouco no fim da tarde, no verão"
+1106,11,06,1 dormitório,30.54,R2V,book (planta do final),,Canto da frente,leste-sudeste e sul-sudoeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+1107,11,07,studio,24.48,HIS-2,book (planta do final),,Lateral,leste-sudeste,Sol da manhã
+1108,11,08,studio,24.48,HIS-2,planta de prumadas da incorporadora,,Lateral,leste-sudeste,Sol da manhã
+1109,11,09,studio,24.48,HIS-2,planta de prumadas da incorporadora,,Lateral,leste-sudeste,Sol da manhã
+1110,11,10,studio,24.48,HIS-2,planta de prumadas da incorporadora,,Lateral,leste-sudeste,Sol da manhã
+1111,11,11,studio,26.22,HMP,book (planta do final),,Lateral,oeste-noroeste,Sol da tarde
+1112,11,12,studio,24.43,HIS-2,book (planta do final),,Lateral,oeste-noroeste,Sol da tarde
+1113,11,13,1 dormitório,30.54,R2V,book (planta do final),,Canto dos fundos,norte-nordeste e leste-sudeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+1114,11,14,studio,21.47,R2V,book (planta do final),,Fundos,norte-nordeste,"Sol o ano todo, da manhã ao começo da tarde; no inverno, quase o dia todo"
+1115,11,15,studio,21.47,R2V,book (planta do final),,Fundos,norte-nordeste,"Sol o ano todo, da manhã ao começo da tarde; no inverno, quase o dia todo"
+1116,11,16,studio,21.47,R2V,book (planta do final),,Fundos,norte-nordeste,"Sol o ano todo, da manhã ao começo da tarde; no inverno, quase o dia todo"
+1117,11,17,1 dormitório,30.54,R2V,book (planta do final),,Canto dos fundos,norte-nordeste e oeste-noroeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+1118,11,18,studio,24.43,HIS-2,planta de prumadas da incorporadora,,Lateral,oeste-noroeste,Sol da tarde
+1201,12,01,studio,26.22,HMP,tabela out/2026,,Lateral,oeste-noroeste,Sol da tarde
+1202,12,02,1 dormitório,30.54,R2V,book e tabela out/2026,,Canto da frente,oeste-noroeste e sul-sudoeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+1203,12,03,studio,20.00,R2V,book e tabela out/2026,,"Frente, voltada para a Rua Capitão Cavalcanti",sul-sudoeste,"Pouco sol direto; um pouco no fim da tarde, no verão"
+1204,12,04,studio,20.00,R2V,book e tabela out/2026,,"Frente, voltada para a Rua Capitão Cavalcanti",sul-sudoeste,"Pouco sol direto; um pouco no fim da tarde, no verão"
+1205,12,05,studio,20.00,R2V,book e tabela out/2026,,"Frente, voltada para a Rua Capitão Cavalcanti",sul-sudoeste,"Pouco sol direto; um pouco no fim da tarde, no verão"
+1206,12,06,1 dormitório,30.54,R2V,book e tabela out/2026,,Canto da frente,leste-sudeste e sul-sudoeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+1207,12,07,studio,24.48,HIS-2,book e tabela out/2026,,Lateral,leste-sudeste,Sol da manhã
+1208,12,08,studio,24.48,HIS-2,tabela out/2026,,Lateral,leste-sudeste,Sol da manhã
+1209,12,09,studio,24.48,HIS-2,tabela out/2026,,Lateral,leste-sudeste,Sol da manhã
+1210,12,10,studio,24.48,HIS-2,tabela out/2026,,Lateral,leste-sudeste,Sol da manhã
+1211,12,11,studio,26.22,HMP,book e tabela out/2026,,Lateral,oeste-noroeste,Sol da tarde
+1212,12,12,studio,24.43,HIS-2,book e tabela out/2026,,Lateral,oeste-noroeste,Sol da tarde
+1213,12,13,1 dormitório,30.54,R2V,book e tabela out/2026,,Canto dos fundos,norte-nordeste e leste-sudeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+1214,12,14,studio,21.47,R2V,book e tabela out/2026,,Fundos,norte-nordeste,"Sol o ano todo, da manhã ao começo da tarde; no inverno, quase o dia todo"
+1215,12,15,studio,21.47,R2V,book e tabela out/2026,,Fundos,norte-nordeste,"Sol o ano todo, da manhã ao começo da tarde; no inverno, quase o dia todo"
+1216,12,16,studio,21.47,R2V,book e tabela out/2026,,Fundos,norte-nordeste,"Sol o ano todo, da manhã ao começo da tarde; no inverno, quase o dia todo"
+1217,12,17,1 dormitório,30.54,R2V,book e tabela out/2026,,Canto dos fundos,norte-nordeste e oeste-noroeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+1218,12,18,studio,24.43,HIS-2,tabela out/2026,,Lateral,oeste-noroeste,Sol da tarde
+1301,13,01,studio,26.22,HMP,tabela out/2026,,Lateral,oeste-noroeste,Sol da tarde
+1302,13,02,1 dormitório,30.54,R2V,book e tabela out/2026,,Canto da frente,oeste-noroeste e sul-sudoeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+1303,13,03,studio,20.00,R2V,book e tabela out/2026,,"Frente, voltada para a Rua Capitão Cavalcanti",sul-sudoeste,"Pouco sol direto; um pouco no fim da tarde, no verão"
+1304,13,04,studio,20.00,R2V,book e tabela out/2026,,"Frente, voltada para a Rua Capitão Cavalcanti",sul-sudoeste,"Pouco sol direto; um pouco no fim da tarde, no verão"
+1305,13,05,studio,20.00,R2V,book e tabela out/2026,,"Frente, voltada para a Rua Capitão Cavalcanti",sul-sudoeste,"Pouco sol direto; um pouco no fim da tarde, no verão"
+1306,13,06,1 dormitório,30.54,R2V,book e tabela out/2026,,Canto da frente,leste-sudeste e sul-sudoeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+1307,13,07,studio,24.48,HIS-2,book e tabela out/2026,,Lateral,leste-sudeste,Sol da manhã
+1308,13,08,studio,24.48,HIS-2,tabela out/2026,,Lateral,leste-sudeste,Sol da manhã
+1309,13,09,studio,24.48,HIS-2,tabela out/2026,,Lateral,leste-sudeste,Sol da manhã
+1310,13,10,studio,24.48,HIS-2,tabela out/2026,,Lateral,leste-sudeste,Sol da manhã
+1311,13,11,studio,26.22,HMP,book e tabela out/2026,,Lateral,oeste-noroeste,Sol da tarde
+1312,13,12,studio,24.43,HIS-2,book e tabela out/2026,,Lateral,oeste-noroeste,Sol da tarde
+1313,13,13,1 dormitório,30.54,R2V,book e tabela out/2026,,Canto dos fundos,norte-nordeste e leste-sudeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+1314,13,14,studio,21.47,R2V,book e tabela out/2026,,Fundos,norte-nordeste,"Sol o ano todo, da manhã ao começo da tarde; no inverno, quase o dia todo"
+1315,13,15,studio,21.47,R2V,book e tabela out/2026,,Fundos,norte-nordeste,"Sol o ano todo, da manhã ao começo da tarde; no inverno, quase o dia todo"
+1316,13,16,studio,21.47,R2V,book e tabela out/2026,,Fundos,norte-nordeste,"Sol o ano todo, da manhã ao começo da tarde; no inverno, quase o dia todo"
+1317,13,17,1 dormitório,30.54,R2V,book e tabela out/2026,,Canto dos fundos,norte-nordeste e oeste-noroeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+1318,13,18,studio,24.43,HIS-2,tabela out/2026,,Lateral,oeste-noroeste,Sol da tarde
+1401,14,01,studio,26.22,HMP,tabela out/2026,,Lateral,oeste-noroeste,Sol da tarde
+1402,14,02,1 dormitório,30.54,R2V,book e tabela out/2026,,Canto da frente,oeste-noroeste e sul-sudoeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+1403,14,03,studio,20.00,R2V,book e tabela out/2026,,"Frente, voltada para a Rua Capitão Cavalcanti",sul-sudoeste,"Pouco sol direto; um pouco no fim da tarde, no verão"
+1404,14,04,studio,20.00,R2V,book e tabela out/2026,,"Frente, voltada para a Rua Capitão Cavalcanti",sul-sudoeste,"Pouco sol direto; um pouco no fim da tarde, no verão"
+1405,14,05,studio,20.00,R2V,book e tabela out/2026,,"Frente, voltada para a Rua Capitão Cavalcanti",sul-sudoeste,"Pouco sol direto; um pouco no fim da tarde, no verão"
+1406,14,06,1 dormitório,30.54,R2V,book e tabela out/2026,,Canto da frente,leste-sudeste e sul-sudoeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+1407,14,07,studio,24.48,HIS-2,book e tabela out/2026,,Lateral,leste-sudeste,Sol da manhã
+1408,14,08,studio,24.48,HIS-2,tabela out/2026,,Lateral,leste-sudeste,Sol da manhã
+1409,14,09,studio,24.48,HIS-2,tabela out/2026,,Lateral,leste-sudeste,Sol da manhã
+1410,14,10,studio,24.48,HIS-2,tabela out/2026,,Lateral,leste-sudeste,Sol da manhã
+1411,14,11,studio,26.22,HMP,book e tabela out/2026,,Lateral,oeste-noroeste,Sol da tarde
+1412,14,12,studio,24.43,HIS-2,book e tabela out/2026,,Lateral,oeste-noroeste,Sol da tarde
+1413,14,13,1 dormitório,30.54,R2V,book e tabela out/2026,,Canto dos fundos,norte-nordeste e leste-sudeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+1414,14,14,studio,21.47,R2V,book e tabela out/2026,,Fundos,norte-nordeste,"Sol o ano todo, da manhã ao começo da tarde; no inverno, quase o dia todo"
+1415,14,15,studio,21.47,R2V,book e tabela out/2026,,Fundos,norte-nordeste,"Sol o ano todo, da manhã ao começo da tarde; no inverno, quase o dia todo"
+1416,14,16,studio,21.47,R2V,book e tabela out/2026,,Fundos,norte-nordeste,"Sol o ano todo, da manhã ao começo da tarde; no inverno, quase o dia todo"
+1417,14,17,1 dormitório,30.54,R2V,book e tabela out/2026,,Canto dos fundos,norte-nordeste e oeste-noroeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+1418,14,18,studio,24.43,HIS-2,tabela out/2026,,Lateral,oeste-noroeste,Sol da tarde
+1501,15,01,studio,26.22,HMP,tabela out/2026,,Lateral,oeste-noroeste,Sol da tarde
+1502,15,02,1 dormitório,30.54,R2V,book e tabela out/2026,,Canto da frente,oeste-noroeste e sul-sudoeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+1503,15,03,studio,20.00,R2V,book e tabela out/2026,,"Frente, voltada para a Rua Capitão Cavalcanti",sul-sudoeste,"Pouco sol direto; um pouco no fim da tarde, no verão"
+1504,15,04,studio,20.00,R2V,book e tabela out/2026,,"Frente, voltada para a Rua Capitão Cavalcanti",sul-sudoeste,"Pouco sol direto; um pouco no fim da tarde, no verão"
+1505,15,05,studio,20.00,R2V,book e tabela out/2026,,"Frente, voltada para a Rua Capitão Cavalcanti",sul-sudoeste,"Pouco sol direto; um pouco no fim da tarde, no verão"
+1506,15,06,1 dormitório,30.54,R2V,book e tabela out/2026,,Canto da frente,leste-sudeste e sul-sudoeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+1507,15,07,studio,24.48,HIS-2,book e tabela out/2026,,Lateral,leste-sudeste,Sol da manhã
+1508,15,08,studio,24.48,HIS-2,tabela out/2026,,Lateral,leste-sudeste,Sol da manhã
+1509,15,09,studio,24.48,HIS-2,tabela out/2026,,Lateral,leste-sudeste,Sol da manhã
+1510,15,10,studio,24.48,HIS-2,tabela out/2026,,Lateral,leste-sudeste,Sol da manhã
+1511,15,11,studio,26.22,HMP,book e tabela out/2026,,Lateral,oeste-noroeste,Sol da tarde
+1512,15,12,studio,24.43,HIS-2,book e tabela out/2026,,Lateral,oeste-noroeste,Sol da tarde
+1513,15,13,1 dormitório,30.54,R2V,book e tabela out/2026,,Canto dos fundos,norte-nordeste e leste-sudeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+1514,15,14,studio,21.47,R2V,book e tabela out/2026,,Fundos,norte-nordeste,"Sol o ano todo, da manhã ao começo da tarde; no inverno, quase o dia todo"
+1515,15,15,studio,21.47,R2V,book e tabela out/2026,,Fundos,norte-nordeste,"Sol o ano todo, da manhã ao começo da tarde; no inverno, quase o dia todo"
+1516,15,16,studio,21.47,R2V,book e tabela out/2026,,Fundos,norte-nordeste,"Sol o ano todo, da manhã ao começo da tarde; no inverno, quase o dia todo"
+1517,15,17,1 dormitório,30.54,R2V,book e tabela out/2026,,Canto dos fundos,norte-nordeste e oeste-noroeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+1518,15,18,studio,24.43,HIS-2,tabela out/2026,,Lateral,oeste-noroeste,Sol da tarde
+1601,16,01,studio,26.22,HMP,tabela out/2026,,Lateral,oeste-noroeste,Sol da tarde
+1602,16,02,1 dormitório,30.54,R2V,book e tabela out/2026,,Canto da frente,oeste-noroeste e sul-sudoeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+1603,16,03,studio,20.00,R2V,book e tabela out/2026,,"Frente, voltada para a Rua Capitão Cavalcanti",sul-sudoeste,"Pouco sol direto; um pouco no fim da tarde, no verão"
+1604,16,04,studio,20.00,R2V,book e tabela out/2026,,"Frente, voltada para a Rua Capitão Cavalcanti",sul-sudoeste,"Pouco sol direto; um pouco no fim da tarde, no verão"
+1605,16,05,studio,20.00,R2V,book e tabela out/2026,,"Frente, voltada para a Rua Capitão Cavalcanti",sul-sudoeste,"Pouco sol direto; um pouco no fim da tarde, no verão"
+1606,16,06,1 dormitório,30.54,R2V,book e tabela out/2026,,Canto da frente,leste-sudeste e sul-sudoeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+1607,16,07,studio,24.48,HIS-2,book e tabela out/2026,,Lateral,leste-sudeste,Sol da manhã
+1608,16,08,studio,24.48,HIS-2,tabela out/2026,,Lateral,leste-sudeste,Sol da manhã
+1609,16,09,studio,24.48,HIS-2,tabela out/2026,,Lateral,leste-sudeste,Sol da manhã
+1610,16,10,studio,24.48,HIS-2,tabela out/2026,,Lateral,leste-sudeste,Sol da manhã
+1611,16,11,studio,26.22,HMP,book e tabela out/2026,,Lateral,oeste-noroeste,Sol da tarde
+1612,16,12,studio,24.43,HIS-2,book e tabela out/2026,,Lateral,oeste-noroeste,Sol da tarde
+1613,16,13,1 dormitório,30.54,R2V,book e tabela out/2026,,Canto dos fundos,norte-nordeste e leste-sudeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+1614,16,14,studio,21.47,R2V,book e tabela out/2026,,Fundos,norte-nordeste,"Sol o ano todo, da manhã ao começo da tarde; no inverno, quase o dia todo"
+1615,16,15,studio,21.47,R2V,book e tabela out/2026,,Fundos,norte-nordeste,"Sol o ano todo, da manhã ao começo da tarde; no inverno, quase o dia todo"
+1616,16,16,studio,21.47,R2V,book e tabela out/2026,,Fundos,norte-nordeste,"Sol o ano todo, da manhã ao começo da tarde; no inverno, quase o dia todo"
+1617,16,17,1 dormitório,30.54,R2V,book e tabela out/2026,,Canto dos fundos,norte-nordeste e oeste-noroeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+1618,16,18,studio,24.43,HIS-2,tabela out/2026,,Lateral,oeste-noroeste,Sol da tarde
+1701,17,01,studio,26.22,HMP,tabela out/2026,,Lateral,oeste-noroeste,Sol da tarde
+1702,17,02,1 dormitório,30.54,R2V,book e tabela out/2026,,Canto da frente,oeste-noroeste e sul-sudoeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+1703,17,03,studio,20.00,R2V,book e tabela out/2026,,"Frente, voltada para a Rua Capitão Cavalcanti",sul-sudoeste,"Pouco sol direto; um pouco no fim da tarde, no verão"
+1704,17,04,studio,20.00,R2V,book e tabela out/2026,,"Frente, voltada para a Rua Capitão Cavalcanti",sul-sudoeste,"Pouco sol direto; um pouco no fim da tarde, no verão"
+1705,17,05,studio,20.00,R2V,book e tabela out/2026,,"Frente, voltada para a Rua Capitão Cavalcanti",sul-sudoeste,"Pouco sol direto; um pouco no fim da tarde, no verão"
+1706,17,06,1 dormitório,30.54,R2V,book e tabela out/2026,,Canto da frente,leste-sudeste e sul-sudoeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+1707,17,07,studio,24.48,HIS-2,book e tabela out/2026,,Lateral,leste-sudeste,Sol da manhã
+1708,17,08,studio,24.48,HIS-2,tabela out/2026,,Lateral,leste-sudeste,Sol da manhã
+1709,17,09,studio,24.48,HIS-2,tabela out/2026,,Lateral,leste-sudeste,Sol da manhã
+1710,17,10,studio,24.48,HIS-2,tabela out/2026,,Lateral,leste-sudeste,Sol da manhã
+1711,17,11,studio,26.22,HMP,book e tabela out/2026,,Lateral,oeste-noroeste,Sol da tarde
+1712,17,12,studio,24.43,HIS-2,book e tabela out/2026,,Lateral,oeste-noroeste,Sol da tarde
+1713,17,13,1 dormitório,30.54,R2V,book e tabela out/2026,,Canto dos fundos,norte-nordeste e leste-sudeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+1714,17,14,studio,21.47,R2V,book e tabela out/2026,,Fundos,norte-nordeste,"Sol o ano todo, da manhã ao começo da tarde; no inverno, quase o dia todo"
+1715,17,15,studio,21.47,R2V,book e tabela out/2026,,Fundos,norte-nordeste,"Sol o ano todo, da manhã ao começo da tarde; no inverno, quase o dia todo"
+1716,17,16,studio,21.47,R2V,book e tabela out/2026,,Fundos,norte-nordeste,"Sol o ano todo, da manhã ao começo da tarde; no inverno, quase o dia todo"
+1717,17,17,1 dormitório,30.54,R2V,book e tabela out/2026,,Canto dos fundos,norte-nordeste e oeste-noroeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+1718,17,18,studio,24.43,HIS-2,tabela out/2026,,Lateral,oeste-noroeste,Sol da tarde
+1801,18,01,studio,26.22,HMP,planta de prumadas da incorporadora,,Lateral,oeste-noroeste,Sol da tarde
+1802,18,02,1 dormitório,30.54,R2V,book e tabela out/2026,,Canto da frente,oeste-noroeste e sul-sudoeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+1803,18,03,studio,20.00,R2V,book e tabela out/2026,,"Frente, voltada para a Rua Capitão Cavalcanti",sul-sudoeste,"Pouco sol direto; um pouco no fim da tarde, no verão"
+1804,18,04,studio,20.00,R2V,book e tabela out/2026,,"Frente, voltada para a Rua Capitão Cavalcanti",sul-sudoeste,"Pouco sol direto; um pouco no fim da tarde, no verão"
+1805,18,05,studio,20.00,R2V,book e tabela out/2026,,"Frente, voltada para a Rua Capitão Cavalcanti",sul-sudoeste,"Pouco sol direto; um pouco no fim da tarde, no verão"
+1806,18,06,1 dormitório,30.54,R2V,book e tabela out/2026,,Canto da frente,leste-sudeste e sul-sudoeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+1807,18,07,studio,24.48,HIS-2,book (planta do final),,Lateral,leste-sudeste,Sol da manhã
+1808,18,08,studio,24.48,HIS-2,planta de prumadas da incorporadora,,Lateral,leste-sudeste,Sol da manhã
+1809,18,09,studio,24.48,HIS-2,planta de prumadas da incorporadora,,Lateral,leste-sudeste,Sol da manhã
+1810,18,10,studio,24.48,HIS-2,planta de prumadas da incorporadora,,Lateral,leste-sudeste,Sol da manhã
+1811,18,11,studio,26.22,HMP,book (planta do final),,Lateral,oeste-noroeste,Sol da tarde
+1812,18,12,studio,24.43,HIS-2,book (planta do final),,Lateral,oeste-noroeste,Sol da tarde
+1813,18,13,1 dormitório,30.54,R2V,book e tabela out/2026,,Canto dos fundos,norte-nordeste e leste-sudeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+1814,18,14,studio,21.47,R2V,book e tabela out/2026,,Fundos,norte-nordeste,"Sol o ano todo, da manhã ao começo da tarde; no inverno, quase o dia todo"
+1815,18,15,studio,21.47,R2V,book e tabela out/2026,,Fundos,norte-nordeste,"Sol o ano todo, da manhã ao começo da tarde; no inverno, quase o dia todo"
+1816,18,16,studio,21.47,R2V,book e tabela out/2026,,Fundos,norte-nordeste,"Sol o ano todo, da manhã ao começo da tarde; no inverno, quase o dia todo"
+1817,18,17,1 dormitório,30.54,R2V,book (planta do final),,Canto dos fundos,norte-nordeste e oeste-noroeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+1818,18,18,studio,24.43,HIS-2,planta de prumadas da incorporadora,,Lateral,oeste-noroeste,Sol da tarde
+1901,19,01,studio,26.22,R2V,planta de prumadas da incorporadora,,Lateral,oeste-noroeste,Sol da tarde
+1902,19,02,1 dormitório,30.54,R2V,book (planta do final),,Canto da frente,oeste-noroeste e sul-sudoeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+1903,19,03,studio,20.00,R2V,book (planta do final),,"Frente, voltada para a Rua Capitão Cavalcanti",sul-sudoeste,"Pouco sol direto; um pouco no fim da tarde, no verão"
+1904,19,04,studio,20.00,R2V,book (planta do final),,"Frente, voltada para a Rua Capitão Cavalcanti",sul-sudoeste,"Pouco sol direto; um pouco no fim da tarde, no verão"
+1905,19,05,studio,20.00,R2V,book (planta do final),,"Frente, voltada para a Rua Capitão Cavalcanti",sul-sudoeste,"Pouco sol direto; um pouco no fim da tarde, no verão"
+1906,19,06,1 dormitório,30.54,R2V,book (planta do final),,Canto da frente,leste-sudeste e sul-sudoeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+1907,19,07,studio,24.48,R2V,book (planta do final),,Lateral,leste-sudeste,Sol da manhã
+1908,19,08,studio,24.48,R2V,planta de prumadas da incorporadora,,Lateral,leste-sudeste,Sol da manhã
+1909,19,09,studio,24.48,R2V,planta de prumadas da incorporadora,,Lateral,leste-sudeste,Sol da manhã
+1910,19,10,studio,24.48,R2V,planta de prumadas da incorporadora,,Lateral,leste-sudeste,Sol da manhã
+1911,19,11,studio,26.22,R2V,book (planta do final),,Lateral,oeste-noroeste,Sol da tarde
+1912,19,12,studio,24.43,HMP,book (planta do final),,Lateral,oeste-noroeste,Sol da tarde
+1913,19,13,1 dormitório,30.54,R2V,book (planta do final),,Canto dos fundos,norte-nordeste e leste-sudeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+1914,19,14,studio,21.47,R2V,book (planta do final),,Fundos,norte-nordeste,"Sol o ano todo, da manhã ao começo da tarde; no inverno, quase o dia todo"
+1915,19,15,studio,21.47,R2V,book (planta do final),,Fundos,norte-nordeste,"Sol o ano todo, da manhã ao começo da tarde; no inverno, quase o dia todo"
+1916,19,16,studio,21.47,R2V,book (planta do final),,Fundos,norte-nordeste,"Sol o ano todo, da manhã ao começo da tarde; no inverno, quase o dia todo"
+1917,19,17,1 dormitório,30.54,R2V,book (planta do final),,Canto dos fundos,norte-nordeste e oeste-noroeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+1918,19,18,studio,24.43,HMP,planta de prumadas da incorporadora,,Lateral,oeste-noroeste,Sol da tarde
+2001,20,01,studio,26.22,R2V,planta de prumadas da incorporadora,,Lateral,oeste-noroeste,Sol da tarde
+2002,20,02,1 dormitório,30.54,R2V,book (planta do final),,Canto da frente,oeste-noroeste e sul-sudoeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+2003,20,03,studio,20.00,R2V,book (planta do final),,"Frente, voltada para a Rua Capitão Cavalcanti",sul-sudoeste,"Pouco sol direto; um pouco no fim da tarde, no verão"
+2004,20,04,studio,20.00,R2V,book (planta do final),,"Frente, voltada para a Rua Capitão Cavalcanti",sul-sudoeste,"Pouco sol direto; um pouco no fim da tarde, no verão"
+2005,20,05,studio,20.00,R2V,book (planta do final),,"Frente, voltada para a Rua Capitão Cavalcanti",sul-sudoeste,"Pouco sol direto; um pouco no fim da tarde, no verão"
+2006,20,06,1 dormitório,30.54,R2V,book (planta do final),,Canto da frente,leste-sudeste e sul-sudoeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+2007,20,07,studio,24.48,R2V,book (planta do final),,Lateral,leste-sudeste,Sol da manhã
+2008,20,08,studio,24.48,R2V,planta de prumadas da incorporadora,,Lateral,leste-sudeste,Sol da manhã
+2009,20,09,studio,24.48,R2V,planta de prumadas da incorporadora,,Lateral,leste-sudeste,Sol da manhã
+2010,20,10,studio,24.48,R2V,planta de prumadas da incorporadora,,Lateral,leste-sudeste,Sol da manhã
+2011,20,11,studio,26.22,R2V,book (planta do final),,Lateral,oeste-noroeste,Sol da tarde
+2012,20,12,studio,24.43,R2V,book (planta do final),,Lateral,oeste-noroeste,Sol da tarde
+2013,20,13,1 dormitório,30.54,R2V,book (planta do final),,Canto dos fundos,norte-nordeste e leste-sudeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+2014,20,14,studio,21.47,R2V,book (planta do final),,Fundos,norte-nordeste,"Sol o ano todo, da manhã ao começo da tarde; no inverno, quase o dia todo"
+2015,20,15,studio,21.47,R2V,book (planta do final),,Fundos,norte-nordeste,"Sol o ano todo, da manhã ao começo da tarde; no inverno, quase o dia todo"
+2016,20,16,studio,21.47,R2V,book (planta do final),,Fundos,norte-nordeste,"Sol o ano todo, da manhã ao começo da tarde; no inverno, quase o dia todo"
+2017,20,17,1 dormitório,30.54,R2V,book (planta do final),,Canto dos fundos,norte-nordeste e oeste-noroeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+2018,20,18,studio,24.43,R2V,planta de prumadas da incorporadora,,Lateral,oeste-noroeste,Sol da tarde
+2101,21,01,studio,26.22,R2V,planta de prumadas da incorporadora,,Lateral,oeste-noroeste,Sol da tarde
+2102,21,02,1 dormitório,30.54,R2V,book (planta do final),,Canto da frente,oeste-noroeste e sul-sudoeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+2103,21,03,studio,20.00,R2V,book (planta do final),,"Frente, voltada para a Rua Capitão Cavalcanti",sul-sudoeste,"Pouco sol direto; um pouco no fim da tarde, no verão"
+2104,21,04,studio,20.00,R2V,book (planta do final),,"Frente, voltada para a Rua Capitão Cavalcanti",sul-sudoeste,"Pouco sol direto; um pouco no fim da tarde, no verão"
+2105,21,05,studio,20.00,R2V,book (planta do final),,"Frente, voltada para a Rua Capitão Cavalcanti",sul-sudoeste,"Pouco sol direto; um pouco no fim da tarde, no verão"
+2106,21,06,1 dormitório,30.54,R2V,book (planta do final),,Canto da frente,leste-sudeste e sul-sudoeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+2107,21,07,studio,24.48,R2V,book (planta do final),,Lateral,leste-sudeste,Sol da manhã
+2108,21,08,studio,24.48,R2V,planta de prumadas da incorporadora,,Lateral,leste-sudeste,Sol da manhã
+2109,21,09,studio,24.48,R2V,planta de prumadas da incorporadora,,Lateral,leste-sudeste,Sol da manhã
+2110,21,10,studio,24.48,R2V,planta de prumadas da incorporadora,,Lateral,leste-sudeste,Sol da manhã
+2111,21,11,studio,26.22,R2V,book (planta do final),,Lateral,oeste-noroeste,Sol da tarde
+2112,21,12,studio,24.43,R2V,book (planta do final),,Lateral,oeste-noroeste,Sol da tarde
+2113,21,13,1 dormitório,30.54,R2V,book (planta do final),,Canto dos fundos,norte-nordeste e leste-sudeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+2114,21,14,studio,21.47,R2V,book (planta do final),,Fundos,norte-nordeste,"Sol o ano todo, da manhã ao começo da tarde; no inverno, quase o dia todo"
+2115,21,15,studio,21.47,R2V,book (planta do final),,Fundos,norte-nordeste,"Sol o ano todo, da manhã ao começo da tarde; no inverno, quase o dia todo"
+2116,21,16,studio,21.47,R2V,book (planta do final),,Fundos,norte-nordeste,"Sol o ano todo, da manhã ao começo da tarde; no inverno, quase o dia todo"
+2117,21,17,1 dormitório,30.54,R2V,book (planta do final),,Canto dos fundos,norte-nordeste e oeste-noroeste,"Unidade de canto; o sol depende dos lados com janela, que confirmamos na planta da unidade"
+2118,21,18,studio,24.43,R2V,planta de prumadas da incorporadora,,Lateral,oeste-noroeste,Sol da tarde
