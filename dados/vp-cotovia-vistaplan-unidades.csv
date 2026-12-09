@@ -1,0 +1,375 @@
+unidade,pavimento,final,tipologia,area_privativa_m2,regime,vaga,face,sol
+0201,2,01,studio,22.96,R2V,sem vaga,oeste-noroeste,sol da tarde o ano todo
+0202,2,02,studio,22.36,R2V,sem vaga,oeste-noroeste,sol da tarde o ano todo
+0203,2,03,1 dormitório,37.04,R2V,com vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+0204,2,04,1 dormitório,37.04,R2V,com vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+0205,2,05,studio,22.36,R2V,sem vaga,leste-sudeste,sol da manhã o ano todo
+0206,2,06,studio,22.36,R2V,sem vaga,leste-sudeste,sol da manhã o ano todo
+0207,2,07,1 dormitório,30.62,R2V,opção de vaga,leste-sudeste,sol da manhã o ano todo
+0208,2,08,1 dormitório garden,,R2V,opção de vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+0209,2,09,1 dormitório garden,,R2V,opção de vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+0210,2,10,studio garden,,R2V,opção de vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+0211,2,11,studio garden,,R2V,opção de vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+0212,2,12,studio garden,,R2V,opção de vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+0213,2,13,studio garden,,R2V,opção de vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+0214,2,14,1 dormitório garden,,R2V,opção de vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+0215,2,15,1 dormitório garden,,R2V,com vaga,oeste-noroeste,sol da tarde o ano todo
+0216,2,16,1 dormitório,37.04,R2V,com vaga,oeste-noroeste,sol da tarde o ano todo
+0217,2,17,1 dormitório,29.92,R2V,sem vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+0218,2,18,2 dormitórios,45.10,R2V,com vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+0219,2,19,studio,22.96,R2V,sem vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+0301,3,01,studio,22.96,R2V,sem vaga,oeste-noroeste,sol da tarde o ano todo
+0302,3,02,studio,22.36,R2V,sem vaga,oeste-noroeste,sol da tarde o ano todo
+0303,3,03,1 dormitório,37.04,R2V,com vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+0304,3,04,1 dormitório,37.04,R2V,com vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+0305,3,05,studio,22.36,R2V,sem vaga,leste-sudeste,sol da manhã o ano todo
+0306,3,06,studio,22.36,R2V,sem vaga,leste-sudeste,sol da manhã o ano todo
+0307,3,07,1 dormitório,30.62,R2V,opção de vaga,leste-sudeste,sol da manhã o ano todo
+0308,3,08,1 dormitório,32.21,R2V,opção de vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+0309,3,09,1 dormitório,29.74,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+0310,3,10,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+0311,3,11,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+0312,3,12,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+0313,3,13,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+0314,3,14,1 dormitório,29.92,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+0315,3,15,1 dormitório,37.04,R2V,com vaga,oeste-noroeste,sol da tarde o ano todo
+0316,3,16,1 dormitório,37.04,R2V,com vaga,oeste-noroeste,sol da tarde o ano todo
+0317,3,17,1 dormitório,29.92,R2V,sem vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+0318,3,18,2 dormitórios,45.10,R2V,com vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+0319,3,19,studio,22.96,R2V,sem vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+0401,4,01,studio,22.96,R2V,sem vaga,oeste-noroeste,sol da tarde o ano todo
+0402,4,02,studio,22.36,R2V,sem vaga,oeste-noroeste,sol da tarde o ano todo
+0403,4,03,1 dormitório,37.04,R2V,com vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+0404,4,04,1 dormitório,37.04,R2V,com vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+0405,4,05,studio,22.36,R2V,sem vaga,leste-sudeste,sol da manhã o ano todo
+0406,4,06,studio,22.36,R2V,sem vaga,leste-sudeste,sol da manhã o ano todo
+0407,4,07,1 dormitório,30.62,R2V,opção de vaga,leste-sudeste,sol da manhã o ano todo
+0408,4,08,1 dormitório,32.21,R2V,opção de vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+0409,4,09,1 dormitório,29.74,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+0410,4,10,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+0411,4,11,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+0412,4,12,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+0413,4,13,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+0414,4,14,1 dormitório,29.92,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+0415,4,15,1 dormitório,37.04,R2V,com vaga,oeste-noroeste,sol da tarde o ano todo
+0416,4,16,1 dormitório,37.04,R2V,com vaga,oeste-noroeste,sol da tarde o ano todo
+0417,4,17,1 dormitório,29.92,R2V,sem vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+0418,4,18,2 dormitórios,45.10,R2V,com vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+0419,4,19,studio,22.96,R2V,sem vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+0501,5,01,studio,22.96,R2V,sem vaga,oeste-noroeste,sol da tarde o ano todo
+0502,5,02,studio,22.36,R2V,sem vaga,oeste-noroeste,sol da tarde o ano todo
+0503,5,03,1 dormitório,37.04,R2V,com vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+0504,5,04,1 dormitório,37.04,R2V,com vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+0505,5,05,studio,22.36,R2V,sem vaga,leste-sudeste,sol da manhã o ano todo
+0506,5,06,studio,22.36,R2V,sem vaga,leste-sudeste,sol da manhã o ano todo
+0507,5,07,1 dormitório,30.62,R2V,opção de vaga,leste-sudeste,sol da manhã o ano todo
+0508,5,08,1 dormitório,32.21,R2V,opção de vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+0509,5,09,1 dormitório,29.74,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+0510,5,10,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+0511,5,11,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+0512,5,12,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+0513,5,13,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+0514,5,14,1 dormitório,29.92,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+0515,5,15,1 dormitório,37.04,R2V,com vaga,oeste-noroeste,sol da tarde o ano todo
+0516,5,16,1 dormitório,37.04,R2V,com vaga,oeste-noroeste,sol da tarde o ano todo
+0517,5,17,1 dormitório,29.92,R2V,sem vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+0518,5,18,2 dormitórios,45.10,R2V,com vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+0519,5,19,studio,22.96,R2V,sem vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+0601,6,01,studio,22.96,R2V,sem vaga,oeste-noroeste,sol da tarde o ano todo
+0602,6,02,studio,22.36,R2V,sem vaga,oeste-noroeste,sol da tarde o ano todo
+0603,6,03,1 dormitório,37.04,R2V,com vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+0604,6,04,1 dormitório,37.04,R2V,com vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+0605,6,05,studio,22.36,R2V,sem vaga,leste-sudeste,sol da manhã o ano todo
+0606,6,06,studio,22.36,R2V,sem vaga,leste-sudeste,sol da manhã o ano todo
+0607,6,07,1 dormitório,30.62,R2V,opção de vaga,leste-sudeste,sol da manhã o ano todo
+0608,6,08,1 dormitório,32.21,R2V,opção de vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+0609,6,09,1 dormitório,29.74,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+0610,6,10,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+0611,6,11,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+0612,6,12,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+0613,6,13,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+0614,6,14,1 dormitório,29.92,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+0615,6,15,1 dormitório,37.04,R2V,com vaga,oeste-noroeste,sol da tarde o ano todo
+0616,6,16,1 dormitório,37.04,R2V,com vaga,oeste-noroeste,sol da tarde o ano todo
+0617,6,17,1 dormitório,29.92,R2V,sem vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+0618,6,18,2 dormitórios,45.10,R2V,com vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+0619,6,19,studio,22.96,R2V,sem vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+0701,7,01,studio,22.96,R2V,sem vaga,oeste-noroeste,sol da tarde o ano todo
+0702,7,02,studio,22.36,R2V,sem vaga,oeste-noroeste,sol da tarde o ano todo
+0703,7,03,1 dormitório,37.04,R2V,com vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+0704,7,04,1 dormitório,37.04,R2V,com vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+0705,7,05,studio,22.36,R2V,sem vaga,leste-sudeste,sol da manhã o ano todo
+0706,7,06,studio,22.36,R2V,sem vaga,leste-sudeste,sol da manhã o ano todo
+0707,7,07,1 dormitório,30.62,R2V,opção de vaga,leste-sudeste,sol da manhã o ano todo
+0708,7,08,1 dormitório,32.21,R2V,opção de vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+0709,7,09,1 dormitório,29.74,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+0710,7,10,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+0711,7,11,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+0712,7,12,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+0713,7,13,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+0714,7,14,1 dormitório,29.92,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+0715,7,15,1 dormitório,37.04,R2V,com vaga,oeste-noroeste,sol da tarde o ano todo
+0716,7,16,1 dormitório,37.04,R2V,com vaga,oeste-noroeste,sol da tarde o ano todo
+0717,7,17,1 dormitório,29.92,R2V,sem vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+0718,7,18,2 dormitórios,45.10,R2V,com vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+0719,7,19,studio,22.96,R2V,sem vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+0801,8,01,studio,22.96,R2V,sem vaga,oeste-noroeste,sol da tarde o ano todo
+0802,8,02,studio,22.36,R2V,sem vaga,oeste-noroeste,sol da tarde o ano todo
+0803,8,03,1 dormitório,37.04,R2V,com vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+0804,8,04,1 dormitório,37.04,R2V,com vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+0805,8,05,studio,22.36,R2V,sem vaga,leste-sudeste,sol da manhã o ano todo
+0806,8,06,studio,22.36,R2V,sem vaga,leste-sudeste,sol da manhã o ano todo
+0807,8,07,1 dormitório,30.62,R2V,opção de vaga,leste-sudeste,sol da manhã o ano todo
+0808,8,08,1 dormitório,32.21,R2V,opção de vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+0809,8,09,1 dormitório,29.74,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+0810,8,10,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+0811,8,11,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+0812,8,12,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+0813,8,13,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+0814,8,14,1 dormitório,29.92,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+0815,8,15,1 dormitório,37.04,R2V,com vaga,oeste-noroeste,sol da tarde o ano todo
+0816,8,16,1 dormitório,37.04,R2V,com vaga,oeste-noroeste,sol da tarde o ano todo
+0817,8,17,1 dormitório,29.92,R2V,sem vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+0818,8,18,2 dormitórios,45.10,R2V,com vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+0819,8,19,studio,22.96,R2V,sem vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+0901,9,01,studio,22.96,R2V,sem vaga,oeste-noroeste,sol da tarde o ano todo
+0902,9,02,studio,22.36,R2V,sem vaga,oeste-noroeste,sol da tarde o ano todo
+0903,9,03,1 dormitório,37.04,R2V,com vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+0904,9,04,1 dormitório,37.04,R2V,com vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+0905,9,05,studio,22.36,R2V,sem vaga,leste-sudeste,sol da manhã o ano todo
+0906,9,06,studio,22.36,R2V,sem vaga,leste-sudeste,sol da manhã o ano todo
+0907,9,07,1 dormitório,30.62,R2V,opção de vaga,leste-sudeste,sol da manhã o ano todo
+0908,9,08,1 dormitório,32.21,R2V,opção de vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+0909,9,09,1 dormitório,29.74,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+0910,9,10,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+0911,9,11,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+0912,9,12,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+0913,9,13,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+0914,9,14,1 dormitório,29.92,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+0915,9,15,1 dormitório,37.04,R2V,com vaga,oeste-noroeste,sol da tarde o ano todo
+0916,9,16,1 dormitório,37.04,R2V,com vaga,oeste-noroeste,sol da tarde o ano todo
+0917,9,17,1 dormitório,29.92,R2V,sem vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+0918,9,18,2 dormitórios,45.10,R2V,com vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+0919,9,19,studio,22.96,R2V,sem vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+1001,10,01,studio,22.96,R2V,sem vaga,oeste-noroeste,sol da tarde o ano todo
+1002,10,02,studio,22.36,R2V,sem vaga,oeste-noroeste,sol da tarde o ano todo
+1003,10,03,1 dormitório,37.04,R2V,com vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+1004,10,04,1 dormitório,37.04,R2V,com vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+1005,10,05,studio,22.36,R2V,sem vaga,leste-sudeste,sol da manhã o ano todo
+1006,10,06,studio,22.36,R2V,sem vaga,leste-sudeste,sol da manhã o ano todo
+1007,10,07,1 dormitório,30.62,R2V,opção de vaga,leste-sudeste,sol da manhã o ano todo
+1008,10,08,1 dormitório,32.21,R2V,opção de vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1009,10,09,1 dormitório,29.74,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1010,10,10,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1011,10,11,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1012,10,12,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1013,10,13,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1014,10,14,1 dormitório,29.92,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1015,10,15,1 dormitório,37.04,R2V,com vaga,oeste-noroeste,sol da tarde o ano todo
+1016,10,16,1 dormitório,37.04,R2V,com vaga,oeste-noroeste,sol da tarde o ano todo
+1017,10,17,1 dormitório,29.92,R2V,sem vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+1018,10,18,2 dormitórios,45.10,R2V,com vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+1019,10,19,studio,22.96,R2V,sem vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+1101,11,01,studio,22.96,R2V,sem vaga,oeste-noroeste,sol da tarde o ano todo
+1102,11,02,studio,22.36,R2V,sem vaga,oeste-noroeste,sol da tarde o ano todo
+1103,11,03,1 dormitório,37.04,R2V,com vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+1104,11,04,1 dormitório,37.04,R2V,com vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+1105,11,05,studio,22.36,R2V,sem vaga,leste-sudeste,sol da manhã o ano todo
+1106,11,06,studio,22.36,R2V,sem vaga,leste-sudeste,sol da manhã o ano todo
+1107,11,07,1 dormitório,30.62,R2V,opção de vaga,leste-sudeste,sol da manhã o ano todo
+1108,11,08,1 dormitório,32.21,R2V,opção de vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1109,11,09,1 dormitório,29.74,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1110,11,10,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1111,11,11,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1112,11,12,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1113,11,13,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1114,11,14,1 dormitório,29.92,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1115,11,15,1 dormitório,37.04,R2V,com vaga,oeste-noroeste,sol da tarde o ano todo
+1116,11,16,1 dormitório,37.04,R2V,com vaga,oeste-noroeste,sol da tarde o ano todo
+1117,11,17,1 dormitório,29.92,R2V,sem vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+1118,11,18,2 dormitórios,45.10,R2V,com vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+1119,11,19,studio,22.96,R2V,sem vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+1201,12,01,studio,22.96,R2V,sem vaga,oeste-noroeste,sol da tarde o ano todo
+1202,12,02,studio,22.36,R2V,sem vaga,oeste-noroeste,sol da tarde o ano todo
+1203,12,03,1 dormitório,37.04,R2V,com vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+1204,12,04,1 dormitório,37.04,R2V,com vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+1205,12,05,studio,22.36,R2V,sem vaga,leste-sudeste,sol da manhã o ano todo
+1206,12,06,studio,22.36,R2V,sem vaga,leste-sudeste,sol da manhã o ano todo
+1207,12,07,1 dormitório,30.62,R2V,opção de vaga,leste-sudeste,sol da manhã o ano todo
+1208,12,08,1 dormitório,32.21,R2V,opção de vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1209,12,09,1 dormitório,29.74,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1210,12,10,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1211,12,11,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1212,12,12,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1213,12,13,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1214,12,14,1 dormitório,29.92,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1215,12,15,1 dormitório,37.04,R2V,com vaga,oeste-noroeste,sol da tarde o ano todo
+1216,12,16,1 dormitório,37.04,R2V,com vaga,oeste-noroeste,sol da tarde o ano todo
+1217,12,17,1 dormitório,29.92,R2V,sem vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+1218,12,18,2 dormitórios,45.10,R2V,com vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+1219,12,19,studio,22.96,R2V,sem vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+1301,13,01,studio,22.96,R2V,sem vaga,oeste-noroeste,sol da tarde o ano todo
+1302,13,02,studio,22.36,R2V,sem vaga,oeste-noroeste,sol da tarde o ano todo
+1303,13,03,1 dormitório,37.04,R2V,com vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+1304,13,04,1 dormitório,37.04,R2V,com vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+1305,13,05,studio,22.36,R2V,sem vaga,leste-sudeste,sol da manhã o ano todo
+1306,13,06,studio,22.36,R2V,sem vaga,leste-sudeste,sol da manhã o ano todo
+1307,13,07,1 dormitório,30.62,R2V,opção de vaga,leste-sudeste,sol da manhã o ano todo
+1308,13,08,1 dormitório,32.21,R2V,opção de vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1309,13,09,1 dormitório,29.74,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1310,13,10,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1311,13,11,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1312,13,12,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1313,13,13,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1314,13,14,1 dormitório,29.92,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1315,13,15,1 dormitório,37.04,R2V,com vaga,oeste-noroeste,sol da tarde o ano todo
+1316,13,16,1 dormitório,37.04,R2V,com vaga,oeste-noroeste,sol da tarde o ano todo
+1317,13,17,1 dormitório,29.92,R2V,sem vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+1318,13,18,2 dormitórios,45.10,R2V,com vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+1319,13,19,studio,22.96,R2V,sem vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+1401,14,01,studio,22.96,R2V,sem vaga,oeste-noroeste,sol da tarde o ano todo
+1402,14,02,studio,22.36,R2V,sem vaga,oeste-noroeste,sol da tarde o ano todo
+1403,14,03,1 dormitório,37.04,R2V,com vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+1404,14,04,1 dormitório,37.04,R2V,com vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+1405,14,05,studio,22.36,R2V,sem vaga,leste-sudeste,sol da manhã o ano todo
+1406,14,06,studio,22.36,R2V,sem vaga,leste-sudeste,sol da manhã o ano todo
+1407,14,07,1 dormitório,30.62,R2V,opção de vaga,leste-sudeste,sol da manhã o ano todo
+1408,14,08,1 dormitório,32.21,R2V,opção de vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1409,14,09,1 dormitório,29.74,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1410,14,10,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1411,14,11,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1412,14,12,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1413,14,13,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1414,14,14,1 dormitório,29.92,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1415,14,15,1 dormitório,37.04,R2V,com vaga,oeste-noroeste,sol da tarde o ano todo
+1416,14,16,1 dormitório,37.04,R2V,com vaga,oeste-noroeste,sol da tarde o ano todo
+1417,14,17,1 dormitório,29.92,R2V,sem vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+1418,14,18,2 dormitórios,45.10,R2V,com vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+1419,14,19,studio,22.96,R2V,sem vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+1501,15,01,studio,22.96,R2V,sem vaga,oeste-noroeste,sol da tarde o ano todo
+1502,15,02,studio,22.36,R2V,sem vaga,oeste-noroeste,sol da tarde o ano todo
+1503,15,03,1 dormitório,37.04,R2V,com vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+1504,15,04,1 dormitório,37.04,R2V,com vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+1505,15,05,studio,22.36,R2V,sem vaga,leste-sudeste,sol da manhã o ano todo
+1506,15,06,studio,22.36,R2V,sem vaga,leste-sudeste,sol da manhã o ano todo
+1507,15,07,1 dormitório,30.62,R2V,opção de vaga,leste-sudeste,sol da manhã o ano todo
+1508,15,08,1 dormitório,32.21,R2V,opção de vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1509,15,09,1 dormitório,29.74,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1510,15,10,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1511,15,11,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1512,15,12,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1513,15,13,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1514,15,14,1 dormitório,29.92,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1515,15,15,1 dormitório,37.04,R2V,com vaga,oeste-noroeste,sol da tarde o ano todo
+1516,15,16,1 dormitório,37.04,R2V,com vaga,oeste-noroeste,sol da tarde o ano todo
+1517,15,17,1 dormitório,29.92,R2V,sem vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+1518,15,18,2 dormitórios,45.10,R2V,com vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+1519,15,19,studio,22.96,R2V,sem vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+1601,16,01,studio,22.96,R2V,sem vaga,oeste-noroeste,sol da tarde o ano todo
+1602,16,02,studio,22.36,R2V,sem vaga,oeste-noroeste,sol da tarde o ano todo
+1603,16,03,1 dormitório,37.04,R2V,com vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+1604,16,04,1 dormitório,37.04,R2V,com vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+1605,16,05,studio,22.36,R2V,sem vaga,leste-sudeste,sol da manhã o ano todo
+1606,16,06,studio,22.36,R2V,sem vaga,leste-sudeste,sol da manhã o ano todo
+1607,16,07,1 dormitório,30.62,R2V,opção de vaga,leste-sudeste,sol da manhã o ano todo
+1608,16,08,1 dormitório,32.21,R2V,opção de vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1609,16,09,1 dormitório,29.74,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1610,16,10,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1611,16,11,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1612,16,12,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1613,16,13,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1614,16,14,1 dormitório,29.92,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1615,16,15,1 dormitório,37.04,R2V,com vaga,oeste-noroeste,sol da tarde o ano todo
+1616,16,16,1 dormitório,37.04,R2V,com vaga,oeste-noroeste,sol da tarde o ano todo
+1617,16,17,1 dormitório,29.92,R2V,sem vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+1618,16,18,2 dormitórios,45.10,R2V,com vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+1619,16,19,studio,22.96,R2V,sem vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+1701,17,01,studio,22.96,R2V,sem vaga,oeste-noroeste,sol da tarde o ano todo
+1702,17,02,studio,22.36,R2V,sem vaga,oeste-noroeste,sol da tarde o ano todo
+1703,17,03,1 dormitório,37.04,R2V,com vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+1704,17,04,1 dormitório,37.04,R2V,com vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+1705,17,05,studio,22.36,R2V,sem vaga,leste-sudeste,sol da manhã o ano todo
+1706,17,06,studio,22.36,R2V,sem vaga,leste-sudeste,sol da manhã o ano todo
+1707,17,07,1 dormitório,30.62,R2V,opção de vaga,leste-sudeste,sol da manhã o ano todo
+1708,17,08,1 dormitório,32.21,R2V,opção de vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1709,17,09,1 dormitório,29.74,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1710,17,10,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1711,17,11,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1712,17,12,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1713,17,13,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1714,17,14,1 dormitório,29.92,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1715,17,15,1 dormitório,37.04,R2V,com vaga,oeste-noroeste,sol da tarde o ano todo
+1716,17,16,1 dormitório,37.04,R2V,com vaga,oeste-noroeste,sol da tarde o ano todo
+1717,17,17,1 dormitório,29.92,R2V,sem vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+1718,17,18,2 dormitórios,45.10,R2V,com vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+1719,17,19,studio,22.96,R2V,sem vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+1801,18,01,studio,22.96,R2V,sem vaga,oeste-noroeste,sol da tarde o ano todo
+1802,18,02,studio,22.36,R2V,sem vaga,oeste-noroeste,sol da tarde o ano todo
+1803,18,03,1 dormitório,37.04,R2V,com vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+1804,18,04,1 dormitório,37.04,R2V,com vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+1805,18,05,studio,22.36,R2V,sem vaga,leste-sudeste,sol da manhã o ano todo
+1806,18,06,studio,22.36,R2V,sem vaga,leste-sudeste,sol da manhã o ano todo
+1807,18,07,1 dormitório,30.62,R2V,opção de vaga,leste-sudeste,sol da manhã o ano todo
+1808,18,08,1 dormitório,32.21,R2V,opção de vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1809,18,09,1 dormitório,29.74,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1810,18,10,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1811,18,11,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1812,18,12,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1813,18,13,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1814,18,14,1 dormitório,29.92,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1815,18,15,1 dormitório,37.04,R2V,com vaga,oeste-noroeste,sol da tarde o ano todo
+1816,18,16,1 dormitório,37.04,R2V,com vaga,oeste-noroeste,sol da tarde o ano todo
+1817,18,17,1 dormitório,29.92,R2V,sem vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+1818,18,18,2 dormitórios,45.10,R2V,com vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+1819,18,19,studio,22.96,R2V,sem vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+1901,19,01,studio,22.96,R2V,sem vaga,oeste-noroeste,sol da tarde o ano todo
+1902,19,02,studio,22.36,R2V,sem vaga,oeste-noroeste,sol da tarde o ano todo
+1903,19,03,1 dormitório,37.04,R2V,com vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+1904,19,04,1 dormitório,37.04,R2V,com vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+1905,19,05,studio,22.36,R2V,sem vaga,leste-sudeste,sol da manhã o ano todo
+1906,19,06,studio,22.36,R2V,sem vaga,leste-sudeste,sol da manhã o ano todo
+1907,19,07,1 dormitório,30.62,R2V,opção de vaga,leste-sudeste,sol da manhã o ano todo
+1908,19,08,1 dormitório,32.21,R2V,opção de vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1909,19,09,1 dormitório,29.74,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1910,19,10,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1911,19,11,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1912,19,12,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1913,19,13,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1914,19,14,1 dormitório,29.92,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+1915,19,15,1 dormitório,37.04,R2V,com vaga,oeste-noroeste,sol da tarde o ano todo
+1916,19,16,1 dormitório,37.04,R2V,com vaga,oeste-noroeste,sol da tarde o ano todo
+1917,19,17,1 dormitório,29.92,R2V,sem vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+1918,19,18,2 dormitórios,45.10,R2V,com vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+1919,19,19,studio,22.96,R2V,sem vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+2001,20,01,studio,22.96,R2V,sem vaga,oeste-noroeste,sol da tarde o ano todo
+2002,20,02,studio,22.36,R2V,sem vaga,oeste-noroeste,sol da tarde o ano todo
+2003,20,03,1 dormitório,37.04,R2V,com vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+2004,20,04,1 dormitório,37.04,R2V,com vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+2005,20,05,studio,22.36,R2V,sem vaga,leste-sudeste,sol da manhã o ano todo
+2006,20,06,studio,22.36,R2V,sem vaga,leste-sudeste,sol da manhã o ano todo
+2007,20,07,1 dormitório,30.62,R2V,opção de vaga,leste-sudeste,sol da manhã o ano todo
+2008,20,08,1 dormitório,32.21,R2V,opção de vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+2009,20,09,1 dormitório,29.74,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+2010,20,10,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+2011,20,11,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+2012,20,12,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+2013,20,13,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+2014,20,14,1 dormitório,29.92,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+2015,20,15,1 dormitório,37.04,R2V,com vaga,oeste-noroeste,sol da tarde o ano todo
+2016,20,16,1 dormitório,37.04,R2V,com vaga,oeste-noroeste,sol da tarde o ano todo
+2017,20,17,1 dormitório,29.92,R2V,sem vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+2018,20,18,2 dormitórios,45.10,R2V,com vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+2019,20,19,studio,22.96,R2V,sem vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+2107,21,07,1 dormitório,30.62,R2V,opção de vaga,leste-sudeste,sol da manhã o ano todo
+2108,21,08,1 dormitório,32.21,R2V,opção de vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+2109,21,09,1 dormitório,29.74,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+2110,21,10,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+2111,21,11,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+2112,21,12,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+2113,21,13,studio,22.36,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+2114,21,14,1 dormitório,29.92,R2V,sem vaga,sul-sudoeste,pouco sol direto e sol à tarde só no verão
+2115,21,15,1 dormitório,37.04,R2V,com vaga,oeste-noroeste,sol da tarde o ano todo
+2116,21,16,1 dormitório,37.04,R2V,com vaga,oeste-noroeste,sol da tarde o ano todo
+2117,21,17,1 dormitório,29.92,R2V,sem vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+2118,21,18,2 dormitórios,45.10,R2V,com vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
+2119,21,19,studio,22.96,R2V,sem vaga,norte-nordeste,sol da manhã o ano todo e quase o dia inteiro no inverno
